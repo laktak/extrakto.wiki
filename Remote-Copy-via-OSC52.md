@@ -9,9 +9,12 @@ printf "\033]52;c;$(base64 | tr -d '\r\n')\a"
 
 You can test if it works with `echo hello | osc52` when in a ssh session - the text should appear on your local clipboard.
 
-Use it in extrakto with
+Use it in extrakto with (`tmux.conf`):
 
 ```
+# allow OSC52 to set the clipboard
+set -g set-clipboard on
+
 set -g @extrakto_clip_tool_run "fg"
 set -g @extrakto_clip_tool "osc52"
 ```
