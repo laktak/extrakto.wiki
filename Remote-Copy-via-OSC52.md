@@ -1,3 +1,5 @@
+> NOTE: you only need this if you run tmux and extrakto on a server to which you connect via ssh. DO NOT USE if you run tmux and extrakto locally.
+
 When you run a tmux session via ssh, you can copy from the remote system to your local machine via the OSC 52 escape sequence/protocol.
 
 Create a shell script `osc52` (and `chmod +x`) somewhere in your `PATH`:
