@@ -2,6 +2,18 @@
 
 When you run a tmux session via ssh, you can copy from the remote system to your local machine via the OSC 52 escape sequence/protocol.
 
+## tmux 3.2 and later
+
+Set in `tmux.conf`:
+
+```
+# allow OSC52 to set the clipboard
+set -g set-clipboard on
+set -g @extrakto_clip_tool_run "tmux_osc52"
+```
+
+## tmux < 3.2
+
 Create a shell script `osc52` (and `chmod +x`) somewhere in your `PATH`:
 
 ```
